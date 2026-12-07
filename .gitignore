@@ -1,0 +1,12 @@
+node_modules/
+out/
+dist/
+.cache/
+reference.mp4
+reference/
+frames/
+.env
+.env.*
+*.log
+.DS_Store
+.remotion/
